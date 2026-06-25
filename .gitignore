@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+students.db
+students.xlsx
+students.csv
+students_report.pdf
